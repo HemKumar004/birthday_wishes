@@ -1,0 +1,56 @@
+.app-shell {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.scene {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+  text-align: center;
+  z-index: 2;
+}
+
+.scene-title {
+  font-size: clamp(1.8rem, 6vw, 3.2rem);
+  font-weight: 800;
+  line-height: 1.15;
+  background: linear-gradient(90deg, #ff5fa2, #a855f7, #3b82f6);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  margin-bottom: 14px;
+  text-shadow: 0 2px 20px rgba(255, 143, 199, 0.3);
+}
+
+.scene-subtitle {
+  font-size: clamp(1rem, 3vw, 1.3rem);
+  font-weight: 600;
+  color: #5b3a7a;
+  max-width: 600px;
+  margin-bottom: 28px;
+  line-height: 1.5;
+}
+
+.big-button {
+  padding: 16px 38px;
+  font-size: clamp(1rem, 3vw, 1.2rem);
+  font-weight: 800;
+  border-radius: 50px;
+  color: white;
+  background: linear-gradient(135deg, #ff6bb3, #a855f7);
+  box-shadow: 0 10px 30px rgba(168, 85, 247, 0.4);
+  letter-spacing: 0.5px;
+  touch-action: manipulation;
+}
+
+.big-button:active {
+  transform: scale(0.96);
+}
